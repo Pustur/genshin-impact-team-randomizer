@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.24] - 2026-12-14
+
+### Added
+
+- New character: Anastasya
+- New character: Danica
+- Support for pnpm
+
 ## [1.4.23] - 2026-11-11
 
 ### Added
@@ -372,6 +380,7 @@ Note: From now on I will release the characters for the whole patch instead of p
 
 - Initial release
 
+[1.4.24]: https://github.com/Pustur/genshin-impact-team-randomizer/compare/1.4.23...1.4.24
 [1.4.23]: https://github.com/Pustur/genshin-impact-team-randomizer/compare/1.4.22...1.4.23
 [1.4.22]: https://github.com/Pustur/genshin-impact-team-randomizer/compare/1.4.21...1.4.22
 [1.4.21]: https://github.com/Pustur/genshin-impact-team-randomizer/compare/1.4.20...1.4.21
